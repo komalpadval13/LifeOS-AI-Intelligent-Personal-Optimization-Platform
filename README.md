@@ -1,3 +1,4 @@
+<img width="1919" height="981" alt="Screenshot 2026-06-23 184052" src="https://github.com/user-attachments/assets/b32a459d-b92a-4cac-931d-504d4cb1f0c1" />
 # LifeOS AI: Intelligent Personal Optimization Platform
 
 **LifeOS AI** is an advanced personal trajectory forecasting and optimization platform. It utilizes machine learning models (XGBoost & LightGBM) combined with a FastAPI backend and a Next.js frontend to model, predict, and optimize key areas of a user's life: **Academic Performance**, **Career Trajectory**, **Financial Health**, and **Productivity / Burnout Risk**.

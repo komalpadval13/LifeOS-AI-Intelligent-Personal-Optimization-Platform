@@ -125,3 +125,7 @@ To manually retrain the prediction models (Academic, Career, and Productivity) u
    python backend/app/ml/train.py
    ```
    *Trained models will be automatically serialized and saved to `backend/app/ml/saved_models/`.*
+
+## Made with <3
+
+## Feel Free to Contribute...!!

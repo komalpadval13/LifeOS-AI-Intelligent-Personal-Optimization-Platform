@@ -1,4 +1,11 @@
-<img width="1919" height="981" alt="Screenshot 2026-06-23 184052" src="https://github.com/user-attachments/assets/b32a459d-b92a-4cac-931d-504d4cb1f0c1" />
+<img width="1916" height="1077" alt="Screenshot 2026-06-23 184005" src="https://github.com/user-attachments/assets/84d48d27-02b5-416a-adb8-c07e2a4910f8" />
+<img width="1908" height="1078" alt="Screenshot 2026-06-23 184011" src="https://github.com/user-attachments/assets/c760a2ea-a18a-4cd1-a99f-b803f90a5e9a" />
+<img width="1919" height="846" alt="Screenshot 2026-06-23 184019" src="https://github.com/user-attachments/assets/666d6384-33ff-490f-a7d5-a71e7f520f7b" />
+<img width="1911" height="791" alt="Screenshot 2026-06-23 184027" src="https://github.com/user-attachments/assets/06aab40c-8ace-4d66-bd04-e4ee9b72f15c" />
+<img width="1919" height="1079" alt="Screenshot 2026-06-23 184035" src="https://github.com/user-attachments/assets/09bdfa33-5b87-4e02-8a68-f143e89d16df" />
+<img width="1919" height="830" alt="Screenshot 2026-06-23 184042" src="https://github.com/user-attachments/assets/be1ad972-7f67-41c0-8718-41bd6d976631" />
+<img width="1919" height="981" alt="Screenshot 2026-06-23 184052" src="https://github.com/user-attachments/assets/7a0c7e41-7dff-4b85-bbdc-ed8504284178" />
+
 # LifeOS AI: Intelligent Personal Optimization Platform
 
 **LifeOS AI** is an advanced personal trajectory forecasting and optimization platform. It utilizes machine learning models (XGBoost & LightGBM) combined with a FastAPI backend and a Next.js frontend to model, predict, and optimize key areas of a user's life: **Academic Performance**, **Career Trajectory**, **Financial Health**, and **Productivity / Burnout Risk**.
